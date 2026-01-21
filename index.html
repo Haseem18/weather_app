@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SkyCast</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <div class="app">
+        <div class="card">
+            <h1>SkyCast</h1>
+
+            <form>
+                <input type="text" name="city" placeholder="Enter city name..." required />
+                <button type="submit">Search</button>
+            </form>
+
+            <div class="loader hidden"></div>
+            <p class="error hidden"></p>
+
+            <div class="weather hidden">
+                <h2 class="city"></h2>
+                <p class="temp"></p>
+                <p class="desc"></p>
+                <div class="meta">
+                    <span class="humidity"></span>
+                    <span class="wind"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
